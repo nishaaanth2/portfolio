@@ -43,26 +43,34 @@ export const links = [
 
 export const experiencesData = [
   {
+    title: "Senior Fullstack Developer",
+    location: "myGrape, Chennai",
+    description:
+      "Building MGScale, an IVF & cryogenic monitoring platform with real-time dashboards, alerting workflows, and event-driven telemetry ingestion on Azure (App Service, Event Hubs, Functions, Front Door, Key Vault, Application Insights).",
+    icon: React.createElement(CgWorkAlt),
+    date: "Feb 2026 – Present",
+  },
+  {
     title: "Senior Architect & Lead Developer",
     location: "ADRIG AI Technologies Pvt. Ltd, Chennai",
     description:
-      "Leading full-stack development of scalable SaaS platforms. Specializing in AI-driven workflows, microservices architecture, and real-time business messaging automation.",
+      "Architected Aladdyn, an AI business messaging SaaS (WhatsApp, Email, Instagram) with RAG pipelines and Node.js microservices. Built the Kitty Magic real-time chat microservice and the Railway Rule Clarifier AI platform. Managed infrastructure on AWS EC2, S3, Lambda, and Docker.",
     icon: React.createElement(CgWorkAlt),
-    date: "Nov 2023 – Present",
+    date: "Dec 2024 – Feb 2026",
   },
   {
-    title: "Freelancer",
-    location: "Remote",
+    title: "Freelance Software Engineer",
+    location: "Freelance / Independent",
     description:
-      "Helping startup companies grow their business together. Providing technical expertise and development services to support business growth and innovation.",
+      "Project Manager and Lead Developer for Barron Tech Serve's employee tracking platform. Built the Wedlink studio website and a serverless GPT-based OCR application on AWS Lambda and EC2 with Auth0.",
     icon: React.createElement(CgWorkAlt),
-    date: "Nov 2023 – Present",
+    date: "Nov 2023 – Feb 2026",
   },
   {
-    title: "Full Stack Developer",
+    title: "Full Stack Developer / Project Manager",
     location: "Orgware Tech, Chennai",
     description:
-      "Developed and maintained full-stack applications using Next.js, ReactJS, ExpressJS, and various databases. Managed project structure and ensured timely delivery.",
+      "Led a stock price prediction platform as Project Manager and Lead Developer, building frontend and backend with React, Node.js, and MongoDB, and managing deployments and performance optimization.",
     icon: React.createElement(FaReact),
     date: "Aug 2022 – Nov 2023",
   },
@@ -70,7 +78,7 @@ export const experiencesData = [
     title: "Full Stack Developer",
     location: "Guardian Link, Chennai",
     description:
-      "Led the architecture and development of NFT Analytics platforms using ReactJS, ExpressJS, Python, and AWS Lambda.",
+      "Developed backend data pipelines for NFTGDP, a multi-chain NFT analytics platform, using Python, AWS Lambda, MongoDB, and Web3 data sources.",
     icon: React.createElement(FaReact),
     date: "Oct 2021 – Jul 2022",
   },
@@ -78,7 +86,7 @@ export const experiencesData = [
     title: "Backend Developer",
     location: "AIOTY Labs, Chennai",
     description:
-      "Developed backend services using Flask, MQTT, and implemented machine learning models (.mlmodel) for real-time data processing.",
+      "Built backend services for NFT LENS, a real-time multi-chain NFT scanner, with Flask REST APIs, MQTT data ingestion, and ML models for pattern analysis and anomaly detection.",
     icon: React.createElement(CgWorkAlt),
     date: "Oct 2020 – Sep 2021",
   },
@@ -102,9 +110,16 @@ export const experiencesData = [
 
 export const projectsData = [
   {
+    title: "MGScale",
+    description:
+      "IVF & cryogenic monitoring platform for IVF and CGT facilities. Real-time dashboards for temperatures, liquid nitrogen levels, and device connectivity, with threshold alerting, audit trails, and maintenance reporting.",
+    tags: ["Azure App Service", "Event Hubs", "Azure Functions", "Front Door", "Key Vault", "Application Insights", "Event-Driven", "Real-time Dashboards"],
+    imageUrl: unknown,
+  },
+  {
     title: "Aladdyn",
     description:
-      "SaaS platform connecting AI agents to business messaging channels (WhatsApp, Email, Instagram). Enables automation and scaling of customer support conversations.",
+      "AI-driven SaaS platform connecting AI agents to WhatsApp, Email, and Instagram. RAG pipelines for contextual real-time responses, webhook integrations, and message orchestration on scalable microservices.",
     tags: ["Vite", "Express.js", "Microservices", "PostgreSQL", "Prisma ORM", "Mail Server", "MCP", "RAG", "Microsoft Azure", "DevOps"],
     imageUrl: aladdyn,
     url: "https://aladdyn.io",
@@ -112,56 +127,56 @@ export const projectsData = [
   {
     title: "Kitty Magic",
     description:
-      "Real-time chat microservice for event organization and group interactions with Socket.io integration.",
+      "Real-time chat microservice built with Socket.io, featuring event-driven messaging, message persistence, and concurrency handling optimized for high-traffic environments.",
     tags: ["Express.js", "Socket.io", "PostgreSQL", "Prisma"],
     imageUrl: kittymagic,
   },
   {
     title: "Barron Tech Serve",
     description:
-      "Mobile app for employee tracking with live GPS dashboard. Managed as Project Manager, Team Lead, and Developer. Features real-time location tracking, trip management, and location-based expense calculation.",
+      "Mobile employee tracking and management platform, delivered as Project Manager and Lead Developer. Admin dashboards, trip management modules, and live GPS tracking APIs.",
     tags: [ "Android", "Real-time Tracking", "GPS", "Admin Panel", "Express.js", "MongoDB"],
     imageUrl: barrontechserve,
   },
   {
     title: "Stock Price Prediction Web",
     description:
-      "Predictive analytics platform with personalized stock recommendations and real-time data processing.",
+      "Predictive analytics platform with personalized stock recommendations. Led as Project Manager and Lead Developer, owning deployment, production releases, and performance optimization.",
     tags: ["React", "Tailwind", "Express", "MongoDB", "AWS EC2", "Vercel"],
     imageUrl: yosoku,
   },
   {
     title: "Wedlink",
     description:
-      "Boutique wedding design studio website for creating timeless wedding invitations. Features elegant designs for modern romantics, showcasing collections, services, and custom invitation design options.",
+      "High-performance marketing website for a boutique wedding design studio, with responsive layouts, smooth animations, and SEO improvements.",
     tags: ["Next.js", "TailwindCSS", "lenis"],
     imageUrl: wedlink,
   },
   {
     title: "Railway Rule Clarifier AI",
     description:
-      "Southern Railway rule book website with multiple interlinked chapters, OCR processing, and AI-powered knowledge support bot. Features comprehensive rule navigation, document extraction, and interactive Q&A system for railway regulations.",
-    tags: ["Next.js", "PostgreSQL", "Tesseract OCR"],
+      "AI-powered Southern Railway rulebook platform with OCR-based document ingestion, RAG-based retrieval and Q&A for accurate rule interpretation, and full-text search over PostgreSQL.",
+    tags: ["Next.js", "PostgreSQL", "Tesseract OCR", "RAG", "Full-Text Search"],
     imageUrl: railwayRuleClarifier,
   },
   {
     title: "NFTGDP",
     description:
-      "Multi-chain NFT analytics pipeline providing insights and data aggregation across multiple blockchain networks.",
-    tags: ["Python", "AWS Lambda", "MongoDB"],
+      "Backend data pipelines for multi-chain NFT analytics, with serverless processing and Web3 data source integration for NFT indexing.",
+    tags: ["Python", "AWS Lambda", "MongoDB", "Web3"],
     imageUrl: nftgdp,
   },
   {
     title: "AI OCR Service",
     description:
-      "OCR extraction service using GPT with serverless processing for document analysis and data extraction.",
+      "Serverless OCR and document analysis app using GPT-based extraction, asynchronous processing on AWS Lambda, Auth0 authentication, and API-driven ingestion on EC2.",
     tags: ["Next.js", "Auth0", "AWS Lambda", "AWS EC2"],
     imageUrl: unknown,
   },
   {
     title: "NFT LENS",
     description:
-      "Multi-chain NFT scanner backend with real-time monitoring and ML-based analysis capabilities.",
+      "Real-time NFT monitoring backend across multiple blockchains, with Flask REST APIs, MQTT ingestion, and ML models for pattern analysis and anomaly detection.",
     tags: ["Flask", "MQTT", "ML model"],
     imageUrl: unknown,
   },
