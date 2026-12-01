@@ -110,13 +110,6 @@ export const experiencesData = [
 
 export const projectsData = [
   {
-    title: "MGScale",
-    description:
-      "IVF & cryogenic monitoring platform for IVF and CGT facilities. Real-time dashboards for temperatures, liquid nitrogen levels, and device connectivity, with threshold alerting, audit trails, and maintenance reporting.",
-    tags: ["Azure App Service", "Event Hubs", "Azure Functions", "Front Door", "Key Vault", "Application Insights", "Event-Driven", "Real-time Dashboards"],
-    imageUrl: unknown,
-  },
-  {
     title: "Aladdyn",
     description:
       "AI-driven SaaS platform connecting AI agents to WhatsApp, Email, and Instagram. RAG pipelines for contextual real-time responses, webhook integrations, and message orchestration on scalable microservices.",
